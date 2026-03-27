@@ -1,0 +1,1 @@
+{\n  \"name\": \"stellar-payment-verifier\",\n  \"version\": \"1.0.0\",\n  \"description\": \"A project to verify Stellar payments\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"test\": \"echo 'Error: no test specified' && exit 1\"\n  },\n  \"dependencies\": {\n    \"@stellar/sdk\": \"^14.0.0\"\n  },\n  \"author\": \"secbyteX03\",\n  \"license\": \"ISC\"\n}\n
